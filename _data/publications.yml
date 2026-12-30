@@ -1,29 +1,40 @@
 main:
 
-  - title: "Trinity: A General Purpose FHE Accelerator"
-    authors: <strong>Xianglong Deng</strong>, Shengyu Fan, Zhicheng Hu, Zhuoyu Tian, Zihao Yang, Jiangrui Yu, Dingyuan Cao, Dan Meng, Rui Hou, Meng Li, Qian Lou, Mingzhe Zhang
-    conference_short: MICRO
-    conference: IEEE/ACM International Symposium on Microarchitecture <strong>(MICRO)</strong>, 2024.
-    pdf: https://dl.acm.org/doi/pdf/10.1109/MICRO61859.2024.00033
-    code: 
-    bibtex: 
-    image: 
-    notes: 
-    doi: https://dl.acm.org/doi/10.1109/MICRO61859.2024.00033
-    slide: 
+  - title: "ArborDorp: An Area Efficient CKKS Accelerator"
+    authors: <strong>Xianglong Deng</strong><sup>*</sup>, Shengyu Fan<sup>*</sup>, Zhicheng Hu, Zhuoyu Tian, Aisen Xie, Liang Chang, Meng Li, Rui Hou, Dan Meng, Mingzhe Zhang
+    conference_short: TCAD
+    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems <strong>(TCAD)</strong>, 2026.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11644701
+    doi: https://doi.org/10.1109/TCAD.2026.3721720
+
+  - title: "CACO: Chiplet-based FHE Acceleration with Inter-Chiplet Communication Optimizations"
+    authors: <strong>Xianglong Deng</strong><sup>*</sup>, Shengyu Fan<sup>*</sup>, Liang Kong<sup>*</sup>, Yilan Zhu, Geng Yang, Lei Chen, Guang Fan, Yi Chen, Yisong Chang, Jian Weng, Shoumeng Yan, Mingzhe Zhang
+    conference_short: TCAD
+    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems <strong>(TCAD)</strong>, 2026.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11594104
+    doi: https://doi.org/10.1109/TCAD.2026.3709687
+
+  - title: "MNEMOS: A GPU-Based TFHE Acceleration Framework with Memory Access Optimization"
+    authors: Junyi Zhang<sup>*</sup>, <strong>Xianglong Deng</strong><sup>*</sup>, Yi Chen, Guang Fan, Lei Chen, Dian Jiao, Shengyu Fan, Zhiwei Wang, Mingzhe Zhang
+    conference_short: ISCA
+    conference: ACM/IEEE Annual International Symposium on Computer Architecture <strong>(ISCA)</strong>, 2026.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11617961
+    doi: https://doi.org/10.1109/ISCA66397.2026.00141
 
   - title: "Neo: Towards Efficient Fully Homomorphic Encryption Acceleration using Tensor Core"
-    authors: Dian Jiao*, <strong>Xianglong Deng*</strong>, Zhiwei Wang, Shengyu Fan, Dan Meng, Rui Hou, Mingzhe Zhang (* Equal contribution)
+    authors: Dian Jiao<sup>*</sup>, <strong>Xianglong Deng</strong><sup>*</sup>, Zhiwei Wang, Shengyu Fan, Yi Chen, Dan Meng, Rui Hou, Mingzhe Zhang
     conference_short: ISCA
-    conference: International Symposium on Computer Architecture <strong>(ISCA)</strong>, 2025.
+    conference: ACM/IEEE Annual International Symposium on Computer Architecture <strong>(ISCA)</strong>, 2025.
     pdf: https://dl.acm.org/doi/pdf/10.1145/3695053.3731408
-    code: 
-    page: 
-    bibtex: 
-    notes: 
-    image: 
     doi: https://doi.org/10.1145/3695053.3731408
-  
+
+  - title: "Trinity: A General Purpose FHE Accelerator"
+    authors: <strong>Xianglong Deng</strong><sup>*</sup>, Shengyu Fan<sup>*</sup>, Zhicheng Hu, Zhuoyu Tian, Zihao Yang, Jiangrui Yu, Dingyuan Cao, Dan Meng, Rui Hou, Meng Li, Qian Lou, Mingzhe Zhang
+    conference_short: MICRO
+    conference: IEEE/ACM International Symposium on Microarchitecture <strong>(MICRO)</strong>, 2024.
+    pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10764606
+    doi: https://doi.org/10.1109/MICRO61859.2024.00033
+
   - title: "FAST: An FHE Accelerator for Scalable-parallelism with Tunable-bit"
     authors: Shengyu Fan, <strong>Xianglong Deng</strong>, Liang Kong, Guiming Shi, Guang Fan, Dan Meng, Rui Hou, Mingzhe Zhang
     conference_short: ISCA
