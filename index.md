@@ -32,8 +32,9 @@ Advisor: [Prof. Liang Chang](https://liang-chang-uestc.github.io/)
 - **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
 - **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
 - **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019. -->
-- **[2026]** [ArborDorp](https://doi.org/10.1109/TCAD.2026.3721720) and [CACO](https://doi.org/10.1109/TCAD.2026.3709687) were accepted by **IEEE TCAD**.
-- **[June 2026]** [MNEMOS](https://doi.org/10.1109/ISCA66397.2026.00141) is accepted to **ISCA 2026**. Thanks to all collaborators.
+- **[July 2026]** [ArborDorp](https://doi.org/10.1109/TCAD.2026.3721720) is accepted to **IEEE TCAD**. Thanks to all collaborators.
+- **[June 2026]** [CACO](https://doi.org/10.1109/TCAD.2026.3709687) is accepted to **IEEE TCAD**. Thanks to all collaborators.
+- **[March 2026]** [MNEMOS](https://doi.org/10.1109/ISCA66397.2026.00141) is accepted to **ISCA 2026**. Thanks to all collaborators.
 - **[July. 2025]** I will join the Artifact Evaluation Committe of **MICRO 2025**.
 - **[July. 2025]** One paper is accepted to **MICRO 2025**. Thanks to all collaborators.
 - **[June. 2025]** One paper is accepted to **CCS 2025**. Thanks to all collaborators.
